@@ -4,5 +4,5 @@
         first_name,
         last_name
 
-    from ssegalewitz_db.jaffle_shop.customers
+    from {{ source('jaffle_shop', 'customers') }}
 

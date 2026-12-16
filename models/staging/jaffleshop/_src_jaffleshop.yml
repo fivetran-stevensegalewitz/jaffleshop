@@ -1,7 +1,12 @@
 sources:
-  - name: jaffleshop
+  - name: jaffle_shop
     database: SSEGALEWITZ_DB
     schema: jaffle_shop
     tables:
       - name: customers
       - name: orders
+  - name: jaffle_shop
+    database: SSEGALEWITZ_DB
+    schema: stripe
+    tables:
+      - name: payment
