@@ -1,0 +1,6 @@
+sources:
+  - name: stripe
+    database: SSEGALEWITZ_DB
+    schema: stripe
+    tables:
+      - name: payment

@@ -3,7 +3,7 @@ with
 
 source as (
 
-    select * from ssegalewitz_db.stripe.payment
+    select * from {{ source('stripe', 'payment') }}
 
 ),
 
