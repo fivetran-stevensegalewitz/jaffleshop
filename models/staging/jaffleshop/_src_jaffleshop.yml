@@ -1,0 +1,7 @@
+sources:
+  - name: jaffleshop
+    database: SSEGALEWITZ_DB
+    schema: jaffle_shop
+    tables:
+      - name: customers
+      - name: orders
