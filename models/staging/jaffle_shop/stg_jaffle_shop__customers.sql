@@ -14,7 +14,8 @@ renamed as (
         last_name
 
     from source
-      where true 
+      where 1=1
+
 
 )
 
