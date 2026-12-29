@@ -1,4 +1,0 @@
-models:
-  - name: jaffle_shop
-    description: Jaffle Shop
-    access: public
