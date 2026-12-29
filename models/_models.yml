@@ -1,4 +1,4 @@
 models:
-  - name: 'jaffle_shop'
-    description: Jaffle Shop data 
+  - name: 'int_orders__pivot'
+    description: Jaffle Shop pivot data 
     access: public
