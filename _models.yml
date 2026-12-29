@@ -1,0 +1,4 @@
+models:
+  - name: 'jaffle_shop'
+    description: Jaffle Shop data 
+    access: public
